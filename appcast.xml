@@ -3,10 +3,10 @@
   <channel>
     <title>Dhvani</title>
     <item>
-      <title>Dhvani 0.1.5</title>
-      <pubDate>Wed, 16 Dec 2026 19:57:17 GMT</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <title>Dhvani 0.1.6</title>
+      <pubDate>Wed, 16 Dec 2026 22:04:18 GMT</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,15 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="38" data-v="0.1.5"><h3>v0.1.5<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<section data-sparkle-version="50" data-v="0.1.6"><h3>v0.1.6<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<ul>
+<li>macOS 27.3에서 볼륨 키를 허용하는 과정을 한 단계씩 알려 주는 안내 창이 생겼습니다. 시스템 설정 옆에 떠서 누를 곳을 그림으로 보여 주고, 빨간 경고 창이 왜 나오는지와 Dhvani가 실제로 쓰는 것 · 쓰지 않는 것을 알려 줍니다. 허용하지 않아도 메뉴 막대의 볼륨 슬라이더는 쓸 수 있습니다.</li>
+<li>설정 › 일반에서 볼륨 키 권한을 네 가지(허용됨 · 일부만 허용됨 · 허용 안 됨 · 확인 못 함)로 보여 줍니다. macOS 27.3에서 일부 앱만 허용했는데 「허용됨」으로 보일 수 있던 것을 고쳤습니다.</li>
+<li>전에 허용한 볼륨 키 권한이 없어지면 바로 알려 줍니다.</li>
+<li>「이 권한에 대해…」에서 시스템 설정의 빨간 느낌표, 메뉴 막대의 활동 표시, 권한을 거두는 방법을 볼 수 있습니다.</li>
+<li>고침: 설정 › 일반 › 머리 색의 도움말이 기본 색을 남색으로 잘못 알려 주던 것(기본은 청록).</li>
+</ul></section>
+<section data-sparkle-version="38" data-v="0.1.5"><h3>v0.1.5<small>2026-12-17</small></h3>
 <ul>
 <li>macOS 27.3에서 바뀐 권한 이름(시스템 및 앱 보호 기능 오버라이드)에 맞춰 볼륨 키 허용 안내를 고쳤습니다. 첫 실행 가이드와 설정 › 일반이 ＋를 눌러 Dhvani를 추가하고 「시스템 보호 기능 오버라이드」를 고르라고 알려 줍니다. macOS 27.2 이하에서는 전과 같고, 이미 허용한 맥은 다시 허용할 필요가 없습니다.</li>
 <li>정보 탭의 저작권 표기를 「© 2026 d2ntr5」로 바꿨습니다.</li>
@@ -49,7 +57,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>소리가 모니터로 나갈 때 볼륨 · 음소거 키(F10 · F11 · F12)로 모니터 볼륨을 바꾸고 화면에 볼륨을 표시합니다(손쉬운 사용 허용 필요).</li>
 <li>첫 실행 가이드, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/dhvani-releases/main/releases/Dhvani-0.1.5.zip" length="3170510" type="application/octet-stream" sparkle:edSignature="hsz3WE65F2qP5dNAqihSMlagVP7L2jke7d+Nk5LfGBBzzEnU1T9+gxS6AG7yvg4pQAhAPsnVBkEGpVNaridmBg=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/dhvani-releases/main/releases/Dhvani-0.1.6.zip" length="3418854" type="application/octet-stream" sparkle:edSignature="KmR+Pch7C89QJkvK2MIZOny1nISiLGSzJ9ihPiJF/8npByiQskqJz0nEjkgaE+JIIRA52rcOynz+Myb8CBj7Bw=="/>
     </item>
   </channel>
 </rss>
