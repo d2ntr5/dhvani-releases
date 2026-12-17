@@ -3,10 +3,10 @@
   <channel>
     <title>Dhvani</title>
     <item>
-      <title>Dhvani 0.1.6</title>
-      <pubDate>Wed, 16 Dec 2026 22:04:18 GMT</pubDate>
-      <sparkle:version>50</sparkle:version>
-      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <title>Dhvani 0.1.7</title>
+      <pubDate>Thu, 17 Dec 2026 12:32:22 GMT</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,11 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="50" data-v="0.1.6"><h3>v0.1.6<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<section data-sparkle-version="57" data-v="0.1.7"><h3>v0.1.7<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<ul>
+<li>고침: 앱을 두 번째 켤 때부터 자동 업데이트 확인이 저절로 꺼지던 것. 이제 새 버전이 나오면 앱이 스스로 알려 줍니다. 저절로 꺼진 것과 직접 끈 것을 구분할 수 없어, 자동 확인을 직접 꺼 두었어도 이번 버전에서 한 번은 다시 켜집니다. 그 뒤에 끄면 꺼진 채로 있습니다.</li>
+</ul></section>
+<section data-sparkle-version="50" data-v="0.1.6"><h3>v0.1.6<small>2026-12-17</small></h3>
 <ul>
 <li>macOS 27.3에서 볼륨 키를 허용하는 과정을 한 단계씩 알려 주는 안내 창이 생겼습니다. 시스템 설정 옆에 떠서 누를 곳을 그림으로 보여 주고, 빨간 경고 창이 왜 나오는지와 Dhvani가 실제로 쓰는 것 · 쓰지 않는 것을 알려 줍니다. 허용하지 않아도 메뉴 막대의 볼륨 슬라이더는 쓸 수 있습니다.</li>
 <li>설정 › 일반에서 볼륨 키 권한을 네 가지(허용됨 · 일부만 허용됨 · 허용 안 됨 · 확인 못 함)로 보여 줍니다. macOS 27.3에서 일부 앱만 허용했는데 「허용됨」으로 보일 수 있던 것을 고쳤습니다.</li>
@@ -57,7 +61,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>소리가 모니터로 나갈 때 볼륨 · 음소거 키(F10 · F11 · F12)로 모니터 볼륨을 바꾸고 화면에 볼륨을 표시합니다(손쉬운 사용 허용 필요).</li>
 <li>첫 실행 가이드, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/dhvani-releases/main/releases/Dhvani-0.1.6.zip" length="3418854" type="application/octet-stream" sparkle:edSignature="KmR+Pch7C89QJkvK2MIZOny1nISiLGSzJ9ihPiJF/8npByiQskqJz0nEjkgaE+JIIRA52rcOynz+Myb8CBj7Bw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/dhvani-releases/main/releases/Dhvani-0.1.7.zip" length="3419747" type="application/octet-stream" sparkle:edSignature="tpBHpBZ3+HPcDJCtfAri2aJMb0GTqxiyEy6c1r3UPnhekm9oriXLniNy59TvtryJCOaWFIri7lFo8PUvJ8nkCQ=="/>
     </item>
   </channel>
 </rss>
